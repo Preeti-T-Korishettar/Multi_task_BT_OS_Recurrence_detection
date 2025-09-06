@@ -1,0 +1,18 @@
+# Virtual environment
+gbm_env/
+
+# Data (too large for GitHub)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs & runs
+runs/
+*.log
