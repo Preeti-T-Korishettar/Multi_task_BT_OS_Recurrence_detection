@@ -3,6 +3,7 @@ gbm_env/
 
 # Data (too large for GitHub)
 data/
+data/raw
 
 # Python cache
 __pycache__/
