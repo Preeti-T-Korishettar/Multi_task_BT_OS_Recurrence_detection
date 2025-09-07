@@ -1,19 +1,21 @@
-# Virtual environment
-gbm_env/
+# Ignore data folder
+/data/
 
-# Data (too large for GitHub)
-data/
-data/raw
+# Ignore Python virtual environment
+/.venv/
 
-# Python cache
+# Ignore scripts (if you don't want to share training scripts)
+/scripts/
+
+# Ignore other cache/temporary files
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Logs & runs
-runs/
 *.log
+
+# Ignore outputs except the trained model
+/outputs/*
+
+# But keep your trained model
+!/outputs/multitask_cox/multitask_cox_model.pt
