@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Enter patient features</h2>
+<form method="post" class="form-grid">
+  {% for feat in feature_order %}
+  <div class="form-row">
+    <label for="{{ feat|replace(' ', '_') }}">{{ labels.get(feat, feat) }}</label>
+    <input type="number" step="any" id="{{ feat|replace(' ', '_') }}" name="{{ feat }}" placeholder="e.g., 65" required>
+  </div>
+  {% endfor %}
+  <div class="actions">
+    <button type="submit">Predict Risks</button>
+    <button type="reset" class="secondary">Clear</button>
+  </div>
+</form>
+{% endblock %}

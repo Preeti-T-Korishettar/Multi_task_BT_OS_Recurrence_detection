@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Prediction</h2>
+<div class="cards">
+  <div class="card">
+    <h3>OS Risk (relative)</h3>
+    <p class="big">{{ "%.3f"|format(os_risk) }}</p>
+    <p><small>Higher = greater hazard for Overall Survival.</small></p>
+  </div>
+  <div class="card">
+    <h3>PFS Risk (relative)</h3>
+    <p class="big">{{ "%.3f"|format(pfs_risk) }}</p>
+    <p><small>Higher = greater hazard for Progression-Free Survival.</small></p>
+  </div>
+</div>
+
+<h3>Inputs you provided</h3>
+<div class="table">
+  <div class="thead">
+    <div>Feature</div><div>Value</div>
+  </div>
+  {% for k, v in form_vals.items() %}
+  <div class="trow">
+    <div>{{ labels.get(k, k) }}</div>
+    <div>{{ v }}</div>
+  </div>
+  {% endfor %}
+</div>
+
+<p class="back">
+  <a href="{{ url_for('index') }}">← Predict for another patient</a>
+</p>
+{% endblock %}
